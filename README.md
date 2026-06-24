@@ -81,7 +81,7 @@ CycleGame/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/NikitaHuslystyi/CyclesGame.git
+   git clone https://github.com/NikitaHuslystyi/CycleGame.git
    cd CyclesGame
    ```
 
@@ -228,7 +228,7 @@ CycleGame/
 
 1. **Клонуйте репозиторій**
    ```bash
-   git clone https://github.com/NikitaHuslystyi/CyclesGame.git
+   git clone https://github.com/NikitaHuslystyi/CycleGame.git
    cd CyclesGame
    ```
 
